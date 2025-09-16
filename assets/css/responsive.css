@@ -1,0 +1,339 @@
+/* Normal desktop :1200px. */
+@media (min-width: 1200px) and (max-width: 1700px) {
+   .container {
+      max-width: 1150px;
+   }
+   .h1,h1 {font-size: 35px;}
+   .h2,h2 {font-size: 30px;}
+   .h3,h3 {font-size: 28px;}
+   .h4,h4 {font-size: 25px;}
+   .h5,h5 {font-size: 18px;}
+   body {
+      font-size: 13px;
+   }
+
+   /* cookie */
+   .cookie-alert p {
+      font-size: 1.15em;
+   }
+
+   /* cta */
+   .cta-area .h1, .cta-area h1 {
+      font-size: 55px;
+   }
+
+   /* Page title */
+   .big-circle-red {
+      font-size: 70px;
+   }
+
+   /* footer */
+   .terms-link li a {
+      font-size: .9em;
+   }
+}
+
+/* Tablet desktop :768px. + Normal desktop :992px.*/
+@media (min-width: 768px) and (max-width: 1199px) {
+   .container {
+      max-width: 904px;
+   }
+   .h1,h1 {font-size: 35px;}
+   .cta-area .h1,
+   .cta-area h1,
+   .h2,h2 {font-size: 30px;}
+   .h3,h3 {font-size: 28px;}
+   .h4,h4 {font-size: 25px;}
+   .h5,h5 {font-size: 20px;}
+   body {
+      font-size: 15px;
+   }
+
+
+   /* HEADER AREA */
+   .mainmenu{
+      display: none;
+   }
+   .logo {
+      width: 19em;
+      margin-top: .5em;
+   }
+
+   /* HERO AREA */
+   .stars {
+      padding: 1.4em 1.6em;
+   }
+   .service-icon {
+      font-size: 1.15em;
+   }
+
+   /* STEPS AREA */
+   .content-p-b-box {
+      padding: 2.5em 2.7em;
+   }
+
+   /* service */
+   .service-item {
+      padding: 2.5em 1.8em;
+   }
+
+   /* footer */
+   .footer-logo img {
+      max-width: 40%;
+   }
+   .footer-logo,
+   .terms-link {
+      text-align: center;
+   }
+   .footer-address {
+      padding-left: 0;
+   }
+   .address-item {
+      word-break: break-all;
+   }
+
+   /* page title */
+   .big-circle-red {
+      font-size: 80px;
+   }
+   .page-title h2 span {
+      margin-top: .5em;
+   }
+
+   /* contact */
+   .contact-page-address .address-item {                                                                             
+      font-size: 1.3em;
+   }
+   
+   
+   /* conditions */
+   .conditions-area p {
+      font-size: 1.33em;
+   }
+   .conditions-area .h2,
+   .conditions-area h2 {
+      margin-top: 2em;
+   }
+
+   /* cookie */
+   .cookie-alert p {
+      font-size: 1em;
+   }
+
+}
+
+/* Normal desktop :992px. */
+@media (min-width: 992px) and (max-width: 1199px) {
+
+}
+
+/* Tablet desktop :768px. */
+@media (min-width: 768px) and (max-width: 991px) {
+   .humberger-bar {
+      font-size: .8em;
+   }
+}
+
+/* small mobile :320px. */
+@media (max-width: 767px) {
+   .h1,h1 {font-size: 30px;}
+   .cta-area .h1, .cta-area h1,
+   .h2,h2 {font-size: 28px;}
+   .h3,h3 {font-size: 25px;}
+   .h4,h4 {font-size: 22px;}
+   .h5,h5 {font-size: 20px;}
+   body {
+      font-size: 15px;
+   }
+   .scrollUp {
+      font-size: .8em;
+   }
+   .section-content{
+      text-align: center;
+   }
+   .section-padding, .section-padding-bottom {
+      padding-bottom: 5.5em;
+   }
+   .section-padding, .section-padding-top {
+      padding-top: 5.5em;
+   }
+   .section-title {
+      margin-bottom: 2.2em;
+   }
+
+   /* HEADER AREA */      
+   .logo {
+      width: 14em;
+      margin-top: .3em;
+   }
+   .mainmenu{
+      display: none;
+   }
+   .humberger-bar {
+      font-size: .6em;
+   }
+   .header-content {
+      padding: 1em 0;
+   }
+
+   
+   /* HERO AREA */
+  .hero-img {
+      margin-top: 4em;
+   }
+   .hero-area .section-content {
+      padding-top: calc(var(--header-h) + 3em);
+      padding-bottom: 0;
+   }
+   .hero-img .stars {
+      -webkit-transform: translate(0%);
+          -ms-transform: translate(0%);
+              transform: translate(0%);
+      font-size: .8em;
+      padding: 1.3em 1.6em;
+      bottom: 5%;
+      border-radius: 1em;
+   }
+
+   /* SERVICE AREA */
+   .service-icon {
+      font-size: 1.1em;
+   }
+
+
+   /* GET START AREA */
+   .content-p-b-box {
+      padding: 5em 1.4em;
+      margin-bottom: 3em;
+   }
+   .get-start-area .content-p-b-box {
+      margin-top: -40%;
+      margin-left: 2%;
+      margin-right: 2%;
+   }
+
+   /* FOOTER AREA */
+   .footer-logo {
+      padding-right: 5%;
+      padding-left: 5%;
+   }
+   .terms-link{
+      text-align: center;
+   }
+   .copyright {
+      font-size: 1.2em;
+   }
+   .address-item h6, .address-item .h6 {
+      font-size: 1.15em;
+   }
+   .footer-address {
+      padding-left: 0;
+   }
+
+
+   /* PAGE TITLE */
+   .big-circle-red {
+      font-size: 42px;
+   }
+   .cross-list li {
+      font-size: 1em;
+   }
+   .bussiness-page-title .site-btn{
+      font-size: 1em;
+   }
+   .bussiness-page-title .cross-list {
+      margin-left: 1em;
+   }
+   .page-title h2 span {
+      margin-top: .4em;
+   }
+
+   /* LOOKUP */
+   .lookup-img picture:nth-child(2) img {
+      margin-top: -9%;
+   }
+
+   /* CTA */
+   .cta-area {
+      height: 39em;
+   }
+
+   /* advice */
+   .advice-area {
+      height: 95em;
+   }
+   .advice-bg {
+      height: 60%;
+   }
+
+   /* about */
+   .about-area .btn-group .site-btn {
+      font-size: .9em;
+      padding-right: 0;
+      padding-left: 0;
+      display: block;
+   }
+
+   /* FAQ */
+   .faq-box-title {
+      padding: 1em 0;
+      padding-right: 1.5em;
+   }
+
+   /* CONTACT PAGE */
+   .contact-page-form {
+      padding: 5.5em 1.3em;
+   }
+   .contact-page-form .site-btn {
+      width: 100%;
+   }
+   .contact-page-address .address-item::after {
+      height: 1px;
+      width: 85%;
+      left: 50%;
+      -webkit-transform: translate(-50%);
+          -ms-transform: translate(-50%);
+              transform: translate(-50%);
+   }
+   .contact-page-address .address-item {
+      padding-right: 0;
+      padding-bottom: 1em;
+      margin-top: 2em;
+   }
+   .contact-page-address div:nth-child(2n) > .address-item {
+      margin-left: 0;
+   }
+   .contact-page-address div:first-child > .address-item {
+      margin-top: 0;
+   }
+   #rcaptcha > * {
+      margin-left: auto;
+      margin-right: auto;
+   }
+
+   /* conditions */
+   .conditions-area p {
+      font-size: 1.33em;
+   }
+
+   /* cookie */
+   .cookie-alert p {
+      font-size: .9em;
+   }
+   .cookie-alert .close {
+      display: block;
+      margin-left: auto;
+      margin-right: auto;
+   }
+   .cookie-alert {
+      padding: .8em 0;
+   }
+}
+
+/* Large Mobile :480px. */
+@media only screen and (min-width: 480px) and (max-width: 767px) {
+   .container {
+      max-width: 350px;
+   }
+}
+
